@@ -18,9 +18,6 @@ layout: default
         {%- endif %}
         <p class="post-list-meta">
           <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%Y. %m. %d." }}</time>
-          {%- if p.series %}
-          <span class="chip">개발일지 {{ p.series }}편</span>
-          {%- endif %}
           {%- for t in p.tags %}
           <span class="chip">{{ t | escape }}</span>
           {%- endfor %}
